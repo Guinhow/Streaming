@@ -1,0 +1,49 @@
+.dashboard-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #121212; 
+  color: white;
+  min-height: 100vh;
+}
+
+.category-section {
+  margin-top: 40px;
+}
+
+.video-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.video-container {
+  display: flex;
+  gap: 15px;
+  overflow-x: hidden;
+  padding-bottom: 10px;
+  scroll-behavior: smooth;
+  flex: 1;
+}
+
+.video-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.6);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.video-btn.left {
+  left: 10px;
+}
+
+.video-btn.right {
+  right: 10px;
+}

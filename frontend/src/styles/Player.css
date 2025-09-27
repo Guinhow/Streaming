@@ -1,0 +1,53 @@
+.player-page {
+  background-color: #121212;
+  min-height: 100vh;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.loading {
+  color: white;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.player-title {
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 28px;
+}
+
+.player-wrapper {
+  width: 100%;
+  max-width: 1080px;
+  height: 600px; /* altura do player */
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.player-description {
+  max-width: 800px;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.back-button {
+  padding: 12px 28px;
+  background: #e50914;
+  border: none;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-button:hover {
+  background: #b00610;
+}
